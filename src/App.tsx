@@ -11,6 +11,9 @@ export default function App() {
 
   useEffect(() => {
     document.body.dataset.page = isAbout ? 'about' : 'work'
+    const url = `https://www.maryadesigns.com${isAbout ? '/about' : '/'}`
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', url)
+    document.querySelector('meta[property="og:url"]')?.setAttribute('content', url)
   }, [isAbout])
 
   return (
