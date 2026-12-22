@@ -27,7 +27,9 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--sans);
-  font-optical-sizing: auto;
+  /* Framer's "Inter Display": the display optical size at every text size */
+  font-optical-sizing: none;
+  font-variation-settings: 'opsz' 32;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -256,7 +258,7 @@ ul {
   border-radius: 999px;
   background: #e9e9e9;
   font-family: var(--mono);
-  font-size: 15px;
+  font-size: 14px;
   color: var(--ink);
   white-space: nowrap;
 }
@@ -270,7 +272,7 @@ ul {
   font-size: 36px;
   line-height: 1.1;
   font-weight: 400;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.018em;
 }
 
 .hero-body {
@@ -285,8 +287,8 @@ ul {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  height: 35px;
-  margin-top: 24px;
+  height: 36px;
+  margin-top: 22px;
   padding: 0 12px 0 14px;
   border-radius: 999px;
   overflow: hidden;
@@ -556,7 +558,7 @@ ul {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
-  margin-top: 28px;
+  margin-top: 26px;
 }
 
 .card {
@@ -581,8 +583,6 @@ ul {
 .card img {
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
   border-radius: 8px;
   background: #f1f1f0;
 }
@@ -610,7 +610,7 @@ ul {
   height: 100%;
   object-fit: cover;
   object-position: center bottom;
-  opacity: 0.32;
+  opacity: 0.18;
   -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.35) 40%, #000 85%);
   mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.35) 40%, #000 85%);
 }
@@ -680,6 +680,7 @@ ul {
 
 .about-photo img {
   width: 100%;
+  height: auto;
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 18px;
