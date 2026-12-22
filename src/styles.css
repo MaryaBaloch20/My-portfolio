@@ -388,8 +388,8 @@ ul {
   height: 302px;
   flex-shrink: 0;
   display: flex;
-  align-items: center;
-  padding: 0 28px;
+  align-items: flex-end;
+  padding: 0 28px 50px;
   background-color: #f3f3f3;
   background-image: radial-gradient(circle, #dadada 1px, transparent 1.2px);
   background-size: 16px 16px;
@@ -479,7 +479,7 @@ ul {
 
 .slide {
   grid-area: 1 / 1;
-  align-self: center;
+  align-self: end;
   opacity: 0;
   filter: blur(4px);
   transform: translateY(6px);
@@ -832,6 +832,7 @@ ul {
 
   .testimonial {
     padding-right: 20px;
+    padding-bottom: 46px;
   }
 
   .work {
