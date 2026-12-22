@@ -57,7 +57,12 @@ export default function Header({ path }: { path: string }) {
         <div className="socials">
           {socials.map(({ href, label, Icon, size }) => (
             <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label}>
-              <Icon size={size} />
+              <span className="icon-outline">
+                <Icon size={size} />
+              </span>
+              <span className="icon-filled">
+                <Icon size={size} filled />
+              </span>
             </a>
           ))}
         </div>
