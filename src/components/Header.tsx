@@ -21,10 +21,10 @@ function Logo() {
 }
 
 const socials = [
-  { href: links.x, label: 'X', Icon: XIcon },
-  { href: links.linkedin, label: 'LinkedIn', Icon: LinkedInIcon },
-  { href: links.whatsapp, label: 'WhatsApp', Icon: WhatsAppIcon },
-  { href: links.upwork, label: 'Upwork', Icon: SparkleIcon },
+  { href: links.x, label: 'X', Icon: XIcon, size: 17 },
+  { href: links.linkedin, label: 'LinkedIn', Icon: LinkedInIcon, size: 22 },
+  { href: links.whatsapp, label: 'WhatsApp', Icon: WhatsAppIcon, size: 22 },
+  { href: links.upwork, label: 'Upwork', Icon: SparkleIcon, size: 25 },
 ]
 
 export default function Header({ path }: { path: string }) {
@@ -55,9 +55,9 @@ export default function Header({ path }: { path: string }) {
           </a>
         </nav>
         <div className="socials">
-          {socials.map(({ href, label, Icon }) => (
+          {socials.map(({ href, label, Icon, size }) => (
             <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label}>
-              <Icon />
+              <Icon size={size} />
             </a>
           ))}
         </div>
