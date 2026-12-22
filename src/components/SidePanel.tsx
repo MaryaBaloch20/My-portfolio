@@ -33,7 +33,7 @@ function Hero() {
     <div className="hero">
       <div className="hero-text">
         <a className="pill" href="/about#pricing" onClick={onLinkClick}>
-          <span className="pill-muted">From</span> Last 5 Years
+          <span className="pill-muted">From</span>{' '}Last 5 Years
         </a>
         <h1 className="hero-title">
           Design + Engineering partner <span className="muted">for startups &amp; companies.</span>

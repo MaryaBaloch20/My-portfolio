@@ -21,10 +21,10 @@ function Logo() {
 }
 
 const socials = [
-  { href: links.x, label: 'X', Icon: XIcon, size: 17 },
-  { href: links.linkedin, label: 'LinkedIn', Icon: LinkedInIcon, size: 22 },
-  { href: links.whatsapp, label: 'WhatsApp', Icon: WhatsAppIcon, size: 22 },
-  { href: links.upwork, label: 'Upwork', Icon: SparkleIcon, size: 25 },
+  { href: links.x, label: 'X', Icon: XIcon, size: 18 },
+  { href: links.linkedin, label: 'LinkedIn', Icon: LinkedInIcon, size: 25 },
+  { href: links.whatsapp, label: 'WhatsApp', Icon: WhatsAppIcon, size: 25 },
+  { href: links.upwork, label: 'Upwork', Icon: SparkleIcon, size: 32 },
 ]
 
 export default function Header({ path }: { path: string }) {

@@ -113,6 +113,7 @@ export default function About() {
       </div>
       <StarField />
       <div className="about-top-fade" aria-hidden="true" />
+      <div className="about-bottom-fade" aria-hidden="true" />
       <div className="about-content">
         <div className="about-intro">
           <h2 className="about-text">
