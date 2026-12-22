@@ -297,6 +297,7 @@ ul {
   font-size: 15px;
   letter-spacing: -0.01em;
   background: radial-gradient(120% 140% at 50% 0%, #4a4a4a 0%, #222 45%, #0d0d0d 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   box-shadow:
     0 8px 18px -6px rgba(0, 0, 0, 0.45),
     0 2px 4px rgba(0, 0, 0, 0.15),

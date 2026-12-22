@@ -1,38 +1,42 @@
 type IconProps = { size?: number }
 
+const stroke = {
+  fill: 'none',
+  stroke: 'currentColor',
+  strokeWidth: 1.7,
+  strokeLinecap: 'round' as const,
+  strokeLinejoin: 'round' as const,
+}
+
 export const XIcon = ({ size = 20 }: IconProps) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-    <path d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.34l4.37 5.78L17.75 3Zm-1.08 16.18h1.7L7.4 4.73H5.58l11.09 14.45Z" />
+  <svg width={size} height={size} viewBox="0 0 24 24" {...stroke} aria-hidden="true">
+    <path d="M4 4l11.733 16h4.267l-11.733 -16z" />
+    <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" />
   </svg>
 )
 
-export const LinkedInIcon = ({ size = 20 }: IconProps) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
-    <rect x="3" y="3" width="18" height="18" rx="2.5" />
-    <path d="M8 10.5V16.5" strokeLinecap="round" />
-    <circle cx="8" cy="7.6" r="0.6" fill="currentColor" />
-    <path d="M11.5 16.5V10.5M11.5 13.2c0-1.6 1-2.7 2.4-2.7s2.1 1 2.1 2.6v3.4" strokeLinecap="round" />
+export const LinkedInIcon = ({ size = 22 }: IconProps) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" {...stroke} aria-hidden="true">
+    <rect x="3.5" y="3.5" width="17" height="17" rx="1.6" />
+    <path d="M8.2 11v5" />
+    <path d="M8.2 8v.01" />
+    <path d="M12 16v-5" />
+    <path d="M15.8 16v-3a1.9 1.9 0 0 0 -3.8 0" />
   </svg>
 )
 
-export const WhatsAppIcon = ({ size = 20 }: IconProps) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
-    <path
-      d="M3.6 20.4l1.2-4.3A8.5 8.5 0 1 1 8 19.3l-4.4 1.1Z"
-      strokeLinejoin="round"
-    />
-    <path
-      d="M9.1 8.2c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.7l-.5.6c-.1.2-.1.4 0 .6.7 1.2 1.6 2.1 2.8 2.7.2.1.4.1.6-.1l.6-.6c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.6v.4c0 .4-.2.8-.6 1-.6.4-1.4.6-2.3.3-2.4-.8-4.4-2.8-5.3-5.2-.3-.9-.1-1.7.2-2.1Z"
-      fill="currentColor"
-      stroke="none"
-    />
+export const WhatsAppIcon = ({ size = 22 }: IconProps) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" {...stroke} aria-hidden="true">
+    <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+    <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
   </svg>
 )
 
-export const SparkleIcon = ({ size = 20 }: IconProps) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" aria-hidden="true">
-    <path d="M10 5.5c.6 3.9 2.1 5.4 6 6-3.9.6-5.4 2.1-6 6-.6-3.9-2.1-5.4-6-6 3.9-.6 5.4-2.1 6-6Z" />
-    <path d="M18 2.5c.3 1.8 1 2.5 2.8 2.8-1.8.3-2.5 1-2.8 2.8-.3-1.8-1-2.5-2.8-2.8 1.8-.3 2.5-1 2.8-2.8Z" />
+export const SparkleIcon = ({ size = 22 }: IconProps) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" {...stroke} aria-hidden="true">
+    <path d="M10 6.5c.55 3.6 1.9 4.95 5.5 5.5c-3.6 .55 -4.95 1.9 -5.5 5.5c-.55 -3.6 -1.9 -4.95 -5.5 -5.5c3.6 -.55 4.95 -1.9 5.5 -5.5z" />
+    <path d="M17.5 2.5v4M15.5 4.5h4" />
+    <path d="M20.5 7v2.6M19.2 8.3h2.6" />
   </svg>
 )
 
