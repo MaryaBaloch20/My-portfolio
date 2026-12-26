@@ -127,7 +127,8 @@ export default function About() {
           </div>
         </div>
         <h2 className="about-text about-text-2">
-          Off the clock, I'm either with family or rewatching something comforting. I like keeping life fun --{' '}
+          Off the clock, I'm usually with family, my chingu (who owns the rights to the word "aesthetics"), or
+          rewatching something comforting. I like keeping life fun --{' '}
           <span className="muted">after all, could the work be any more thought through?</span>
         </h2>
         <ul className="experience">
