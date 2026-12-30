@@ -115,22 +115,23 @@ export default function About() {
       <div className="about-top-fade" aria-hidden="true" />
       <div className="about-bottom-fade" aria-hidden="true" />
       <div className="about-content">
+        <h1 className="sr-only">About Marya Baloch, product designer and design engineer</h1>
         <div className="about-intro">
-          <h2 className="about-text">
+          <p className="about-text">
             I started out writing code, then realized I was spending more time judging the UI than actually building
             it -- so I made the switch. <span className="muted">Best decision I ever made.</span> Now I'm five years
             deep into UI/UX design, working with international clients from my corner in Pakistan, with a development
             background that <span className="muted">makes me think in logic as much as aesthetics.</span>
-          </h2>
+          </p>
           <div className="about-photo">
-            <img src={imageUrl(portrait, 1024)} alt="Marya Baloch" width={1254} height={1254} />
+            <img src={imageUrl(portrait, 1024)} alt="Portrait of Marya Baloch, product designer and design engineer" width={1254} height={1254} />
           </div>
         </div>
-        <h2 className="about-text about-text-2">
+        <p className="about-text about-text-2">
           Off the clock, I'm either with family, which includes my chingu (who owns the rights to the word
           "aesthetics"), or rewatching something comforting. I like keeping life fun --{' '}
           <span className="muted">after all, could the work be any more thought through?</span>
-        </h2>
+        </p>
         <ul className="experience">
           {experience.map((e) => (
             <li key={e.company}>

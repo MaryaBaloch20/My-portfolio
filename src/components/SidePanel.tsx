@@ -28,16 +28,18 @@ function BookCall() {
   )
 }
 
-function Hero() {
+function Hero({ isHome }: { isHome: boolean }) {
+  // The page's main heading on Work; on other pages it's a secondary heading.
+  const Title = isHome ? 'h1' : 'h2'
   return (
     <div className="hero">
       <div className="hero-text">
         <a className="pill" href="/about#pricing" onClick={onLinkClick}>
           <span className="pill-muted">From</span>{' '}Last 5 Years
         </a>
-        <h1 className="hero-title">
+        <Title className="hero-title">
           Design + Engineering partner <span className="muted">for startups &amp; companies.</span>
-        </h1>
+        </Title>
         <p className="hero-body">
           Most designers hand you beautiful screens. I hand you screens that make sense to build, because I spent
           four years studying how to build them :)
@@ -107,10 +109,10 @@ function Testimonials() {
   )
 }
 
-export default function SidePanel() {
+export default function SidePanel({ isHome }: { isHome: boolean }) {
   return (
     <aside className="side">
-      <Hero />
+      <Hero isHome={isHome} />
       <div className="side-fill" aria-hidden="true" />
       <Testimonials />
     </aside>

@@ -895,3 +895,37 @@ ul {
     display: none;
   }
 }
+
+/* ---------- Screen-reader and search-only text ---------- */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- 404 ---------- */
+
+.not-found {
+  padding: 72px 40px 96px;
+}
+
+.not-found-title {
+  font-size: 26px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: -0.011em;
+}
+
+.not-found-link {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--muted);
+}

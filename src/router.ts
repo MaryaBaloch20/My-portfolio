@@ -2,6 +2,14 @@ import { useEffect, useState } from 'react'
 
 const listeners = new Set<() => void>()
 
+// Path used while the build pre-renders a page (there is no window then).
+let serverPath = '/'
+export function setServerPath(path: string) {
+  serverPath = path
+}
+
+const currentPath = () => (typeof window === 'undefined' ? serverPath : window.location.pathname)
+
 export function navigate(to: string) {
   const url = new URL(to, window.location.href)
   if (url.pathname + url.search === window.location.pathname + window.location.search && !url.hash) return
@@ -15,7 +23,7 @@ export function navigate(to: string) {
 }
 
 export function usePath() {
-  const [path, setPath] = useState(window.location.pathname)
+  const [path, setPath] = useState(currentPath)
   useEffect(() => {
     const update = () => setPath(window.location.pathname)
     listeners.add(update)

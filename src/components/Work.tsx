@@ -1,7 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { filters, imageUrl, projects, type Filter, type Project } from '../data'
 
+const ALT: Record<Project['category'], string> = {
+  Web: 'Website design by Marya Baloch',
+  Apps: 'App UI design by Marya Baloch',
+  Brands: 'Brand design by Marya Baloch',
+}
+
 function readFilter(): Filter {
+  if (typeof window === 'undefined') return 'All'
   const value = new URLSearchParams(window.location.search).get('work-type-filter')
   return (filters as readonly string[]).includes(value ?? '') ? (value as Filter) : 'All'
 }
@@ -38,8 +45,9 @@ function Card({ project, index }: { project: Project; index: number }) {
         sizes="(min-width: 1200px) 45vw, (min-width: 810px) 70vw, 100vw"
         width={project.width}
         height={project.height}
-        alt=""
+        alt={ALT[project.category]}
         loading={index < 4 ? 'eager' : 'lazy'}
+        fetchPriority={index < 2 ? 'high' : undefined}
         decoding="async"
       />
     </div>
