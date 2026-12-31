@@ -671,6 +671,8 @@ ul {
 }
 
 .about-content {
+  max-width: 1100px;
+  margin: 0 auto;
   padding: 72px 40px 96px;
 }
 
@@ -751,6 +753,14 @@ ul {
   font-size: 13.5px;
   color: #a9a9a9;
   white-space: nowrap;
+}
+
+/* ---------- Large screens ---------- */
+
+@media (min-width: 2200px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 /* ---------- Tablet ---------- */
