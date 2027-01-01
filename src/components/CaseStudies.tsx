@@ -2,14 +2,14 @@ import { caseStudies } from '../data'
 
 export default function CaseStudies() {
   return (
-    <section className="cases">
+    <section className="work cases">
       <div className="cases-intro">
         <h1 className="cases-title">Case studies</h1>
         <p className="cases-line">
           {caseStudies.length} projects, from the first problem to the shipped product.
         </p>
       </div>
-      <div className="cases-grid">
+      <div className="grid grid-cases">
         {caseStudies.map((c, i) => (
           <article className="case" key={c.name}>
             <div className="case-media">

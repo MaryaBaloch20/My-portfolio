@@ -598,12 +598,7 @@ ul {
 }
 
 /* ---------- Case studies ---------- */
-
-.cases {
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 40px 24px 72px;
-}
+/* Uses the Work page's .work container and .grid, so edges always match. */
 
 .cases-intro {
   padding-left: 11px;
@@ -622,11 +617,8 @@ ul {
   color: var(--muted);
 }
 
-.cases-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 40px 16px;
-  margin-top: 36px;
+.grid-cases {
+  row-gap: 32px;
 }
 
 .case-media {
@@ -836,8 +828,7 @@ ul {
 /* ---------- Tablet ---------- */
 
 @media (max-width: 1199px) {
-  .grid,
-  .cases-grid {
+  .grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }
@@ -924,12 +915,8 @@ ul {
     padding-left: 15px;
   }
 
-  .cases {
-    padding: 36px 20px 56px;
-  }
-
   .cases-intro {
-    padding-left: 0;
+    padding-left: 15px;
   }
 
   .page-about .side {
