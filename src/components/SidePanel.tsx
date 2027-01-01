@@ -14,7 +14,7 @@ const SPARKS = [
   [90, 26],
 ]
 
-function BookCall() {
+export function BookCall() {
   return (
     <a className="book-call" href={links.bookCall} target="_blank" rel="noopener noreferrer">
       <span className="book-call-sparks" aria-hidden="true">

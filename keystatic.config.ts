@@ -59,22 +59,38 @@ export default config({
       columns: ['order'],
       schema: {
         name: fields.slug({
-          name: { label: 'Name', description: 'Shows on the card and as the page title.' },
+          name: { label: 'Name', description: 'The project name, on the card and at the top of the page.' },
           slug: { label: 'Page address', description: 'The end of the link, like maryadesigns.com/case-studies/this-part.' },
         }),
-        line: fields.text({ label: 'One-line result', description: 'Shows under the card and in Google.' }),
+        line: fields.text({
+          label: 'One-line description',
+          description: 'Under the card, at the top of the page, and in Google.',
+        }),
         order: fields.integer({ label: 'Order', description: 'Lower numbers show first.', defaultValue: 0 }),
-        cover: image('Card mockup', 'case-studies', 'The picture on the Case studies page. 4:3 works best.'),
-        role: fields.text({ label: 'Your role' }),
-        result: fields.text({ label: 'Result', multiline: true }),
-        hero: image('Top image', 'case-studies', 'The big picture at the top of the case study. 16:9 works best.'),
+        cover: image('Card mockup', 'case-studies', 'On the Case studies page, and large at the top of this page. 4:3 works best.'),
+        hero: image('Different top image (optional)', 'case-studies', 'Only if the top of the page should show something other than the card mockup.'),
+        year: fields.text({ label: 'Year' }),
+        deliverables: fields.text({ label: 'Deliverables', description: 'Like Web app, Design system.' }),
+        services: fields.text({ label: 'Services', description: 'Like Product design.' }),
+        testimonial: fields.object(
+          {
+            quote: fields.text({ label: 'Quote', multiline: true }),
+            name: fields.text({ label: 'Name' }),
+            company: fields.text({ label: 'Company' }),
+          },
+          { label: 'Testimonial at the top (optional)' },
+        ),
         body: fields.blocks(
           {
             text: {
               label: 'Text',
-              itemLabel: (props) => props.fields.heading.value || 'Text',
+              itemLabel: (props) => props.fields.label.value || props.fields.heading.value || 'Text',
               schema: fields.object({
-                heading: fields.text({ label: 'Heading' }),
+                label: fields.text({
+                  label: 'Section label',
+                  description: 'A small word above, like Introduction. Also shows in the section list on the side.',
+                }),
+                heading: fields.text({ label: 'One-line heading (optional)' }),
                 paragraphs: fields.text({
                   label: 'Paragraphs',
                   description: 'Leave an empty line between paragraphs.',
@@ -116,6 +132,14 @@ export default config({
                 image: image('Image', 'case-studies'),
                 heading: fields.text({ label: 'Heading' }),
                 note: fields.text({ label: 'Note', multiline: true }),
+              }),
+            },
+            testimonial: {
+              label: 'Testimonial',
+              schema: fields.object({
+                quote: fields.text({ label: 'Quote', multiline: true }),
+                name: fields.text({ label: 'Name' }),
+                company: fields.text({ label: 'Company' }),
               }),
             },
           },

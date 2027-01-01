@@ -17,12 +17,15 @@ export type WorkItem = {
 type Img = string | null
 
 export type Block =
-  | { discriminant: 'text'; value: { heading: string; paragraphs: string } }
+  | { discriminant: 'text'; value: { label: string; heading: string; paragraphs: string } }
   | { discriminant: 'image'; value: { image: Img; caption: string } }
   | { discriminant: 'imagePair'; value: { left: Img; right: Img } }
   | { discriminant: 'imageGrid'; value: Img[] }
   | { discriminant: 'numbers'; value: { value: string; label: string }[] }
   | { discriminant: 'imageNote'; value: { image: Img; heading: string; note: string } }
+  | { discriminant: 'testimonial'; value: Testimonial }
+
+export type Testimonial = { quote: string; name: string; company: string }
 
 export type CaseStudy = {
   slug: string
@@ -30,9 +33,11 @@ export type CaseStudy = {
   line: string
   order: number
   cover: Img
-  role: string
-  result: string
   hero: Img
+  year: string
+  deliverables: string
+  services: string
+  testimonial: Testimonial | null
   body: Block[]
 }
 
@@ -51,3 +56,9 @@ export const caseStudies = load<CaseStudy>(
 ).map((c) => ({ ...c, body: c.body ?? [] }))
 
 export const caseStudyFor = (slug: string) => caseStudies.find((c) => c.slug === slug)
+
+// The case study after this one, wrapping round to the first.
+export function nextCaseStudy(slug: string) {
+  const i = caseStudies.findIndex((c) => c.slug === slug)
+  return caseStudies.length > 1 ? caseStudies[(i + 1) % caseStudies.length] : undefined
+}

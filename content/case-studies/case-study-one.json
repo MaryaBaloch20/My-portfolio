@@ -3,15 +3,30 @@
   "line": "One line on the project and what it changed",
   "order": 10,
   "cover": null,
-  "role": "Product designer",
-  "result": "One or two lines on the outcome of the project.",
   "hero": null,
+  "year": "2026",
+  "deliverables": "Web app, Design system",
+  "services": "Product design",
+  "testimonial": {
+    "quote": "A placeholder quote from the client.",
+    "name": "Client name",
+    "company": "Company"
+  },
   "body": [
     {
       "discriminant": "text",
       "value": {
-        "heading": "The problem",
-        "paragraphs": "A short paragraph on what was wrong and who it hurt. This is placeholder text so you can see how a text section reads.\n\nA second paragraph, to show the space between paragraphs."
+        "label": "Introduction",
+        "heading": "",
+        "paragraphs": "A few sentences on who the client is and what they needed. This is placeholder text so you can see how the page reads.\n\nA second paragraph on what you did and how it shipped."
+      }
+    },
+    {
+      "discriminant": "text",
+      "value": {
+        "label": "Research",
+        "heading": "What we learned first",
+        "paragraphs": "A short paragraph about the research and what it showed."
       }
     },
     {
@@ -19,6 +34,54 @@
       "value": {
         "image": null,
         "caption": "A caption under a full-width image"
+      }
+    },
+    {
+      "discriminant": "imagePair",
+      "value": {
+        "left": null,
+        "right": null
+      }
+    },
+    {
+      "discriminant": "testimonial",
+      "value": {
+        "quote": "A placeholder quote from the client, in the middle of the page.",
+        "name": "Client name",
+        "company": "Company"
+      }
+    },
+    {
+      "discriminant": "text",
+      "value": {
+        "label": "Design",
+        "heading": "One decision that mattered",
+        "paragraphs": "How the design came together, and why it works the way it does."
+      }
+    },
+    {
+      "discriminant": "imageNote",
+      "value": {
+        "image": null,
+        "heading": "A detail worth pointing out",
+        "note": "A short note beside a screen, explaining one decision."
+      }
+    },
+    {
+      "discriminant": "imageGrid",
+      "value": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "discriminant": "text",
+      "value": {
+        "label": "Result",
+        "heading": "What changed",
+        "paragraphs": "What happened once it shipped."
       }
     },
     {
@@ -37,44 +100,6 @@
           "label": "Screens redesigned"
         }
       ]
-    },
-    {
-      "discriminant": "imagePair",
-      "value": {
-        "left": null,
-        "right": null
-      }
-    },
-    {
-      "discriminant": "text",
-      "value": {
-        "heading": "The process",
-        "paragraphs": "How the work went, step by step. Replace this with the real story."
-      }
-    },
-    {
-      "discriminant": "imageNote",
-      "value": {
-        "image": null,
-        "heading": "A detail worth pointing out",
-        "note": "A short note beside a screen, explaining one decision and why it mattered."
-      }
-    },
-    {
-      "discriminant": "imageGrid",
-      "value": [
-        null,
-        null,
-        null,
-        null
-      ]
-    },
-    {
-      "discriminant": "text",
-      "value": {
-        "heading": "The result",
-        "paragraphs": "What changed once it shipped."
-      }
     }
   ]
 }

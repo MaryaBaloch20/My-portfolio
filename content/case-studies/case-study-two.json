@@ -3,14 +3,21 @@
   "line": "One line on the project and what it changed",
   "order": 20,
   "cover": null,
-  "role": "Product designer",
-  "result": "One or two lines on the outcome of the project.",
   "hero": null,
+  "year": "2026",
+  "deliverables": "Web app, Design system",
+  "services": "Product design",
+  "testimonial": {
+    "quote": "",
+    "name": "",
+    "company": ""
+  },
   "body": [
     {
       "discriminant": "text",
       "value": {
-        "heading": "Overview",
+        "label": "Introduction",
+        "heading": "",
         "paragraphs": "Placeholder text for this case study."
       }
     }
