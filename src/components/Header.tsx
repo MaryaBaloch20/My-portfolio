@@ -50,6 +50,9 @@ export default function Header({ path }: { path: string }) {
           <a href="/" onClick={onLinkClick} className={path === '/' ? 'active' : ''}>
             Work
           </a>
+          <a href="/case-studies" onClick={onLinkClick} className={path === '/case-studies' ? 'active' : ''}>
+            Case studies
+          </a>
           <a href="/about" onClick={onLinkClick} className={path === '/about' ? 'active' : ''}>
             About
           </a>
@@ -70,6 +73,9 @@ export default function Header({ path }: { path: string }) {
       <div className={`mobile-menu${open ? ' open' : ''}`} aria-hidden={!open}>
         <a href="/" onClick={onLinkClick} tabIndex={open ? 0 : -1}>
           Work
+        </a>
+        <a href="/case-studies" onClick={onLinkClick} tabIndex={open ? 0 : -1}>
+          Case studies
         </a>
         <a href="/about" onClick={onLinkClick} tabIndex={open ? 0 : -1}>
           About

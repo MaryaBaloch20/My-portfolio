@@ -147,3 +147,22 @@ export const experience = [
   { company: 'MUET', role: 'Research Assistant', years: '2023-24' },
   { company: 'Paint Your Memory', role: 'UI Designer', years: '2021-22' },
 ]
+
+// Case studies, in the order they show on the Case studies page.
+// To add one: add an entry here. `image` is the mockup's address (leave it
+// out to show a blank placeholder until the mockup is ready).
+export type CaseStudy = {
+  name: string
+  line: string
+  image?: string
+}
+
+export const caseStudies: CaseStudy[] = [
+  { name: 'Case study one', line: 'One line on the project and what it changed' },
+  { name: 'Case study two', line: 'One line on the project and what it changed' },
+  { name: 'Case study three', line: 'One line on the project and what it changed' },
+  { name: 'Case study four', line: 'One line on the project and what it changed' },
+  { name: 'Case study five', line: 'One line on the project and what it changed' },
+  { name: 'Case study six', line: 'One line on the project and what it changed' },
+  { name: 'Case study seven', line: 'One line on the project and what it changed' },
+]

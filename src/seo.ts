@@ -24,6 +24,13 @@ export const pages: PageMeta[] = [
     updated: '2026-12-30',
   },
   {
+    path: '/case-studies',
+    title: 'Case Studies | Marya Baloch, Product Designer',
+    description:
+      'Product design case studies by Marya Baloch: SaaS dashboards, web apps and mobile apps, from the first problem to the shipped product.',
+    updated: '2027-01-01',
+  },
+  {
     path: '/about',
     title: 'About Marya Baloch, Design Engineer from Pakistan',
     description:

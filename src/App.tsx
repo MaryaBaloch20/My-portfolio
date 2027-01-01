@@ -3,6 +3,7 @@ import Header from './components/Header'
 import SidePanel from './components/SidePanel'
 import Work from './components/Work'
 import About from './components/About'
+import CaseStudies from './components/CaseStudies'
 import NotFound from './components/NotFound'
 import { usePath } from './router'
 import { notFoundMeta, pageFor, SITE_URL } from './seo'
@@ -39,7 +40,9 @@ export default function App() {
       <Header path={path} />
       <div className="layout">
         <SidePanel isHome={path === '/'} />
-        <main className="main">{isAbout ? <About /> : page ? <Work /> : <NotFound />}</main>
+        <main className="main">
+          {isAbout ? <About /> : path === '/case-studies' ? <CaseStudies /> : page ? <Work /> : <NotFound />}
+        </main>
       </div>
     </div>
   )
