@@ -846,18 +846,28 @@ ul {
   display: none;
 }
 
+/* On wide screens the section list gets its own column on the right.
+   Images and text stop before it, so it never sits on top of them. */
 @media (min-width: 1500px) {
-  .cs-index {
+  .case-study {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 150px;
+    column-gap: 40px;
+  }
+
+  .case-study > * {
+    grid-column: 1;
+  }
+
+  .case-study > .cs-index {
+    grid-column: 2;
+    grid-row: 1 / span 20;
+    align-self: start;
     position: sticky;
     top: calc(var(--header-h) + 40px);
-    float: right;
     display: flex;
     flex-direction: column;
     gap: 6px;
-    width: 150px;
-    height: 0;
-    overflow: visible;
-    margin-right: 11px;
   }
 
   .cs-index a {
