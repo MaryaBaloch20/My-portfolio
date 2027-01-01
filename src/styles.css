@@ -605,7 +605,6 @@ ul {
   max-width: 520px;
 }
 
-.cases-title,
 .cases-line {
   font-size: 17px;
   line-height: 1.45;
@@ -630,14 +629,26 @@ ul {
     0 1px 3px rgba(0, 0, 0, 0.04);
 }
 
+.case-frame {
+  overflow: hidden;
+  border-radius: 8px;
+  background: #e9e8e5;
+}
+
 .case-media img,
 .case-placeholder {
   display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  border-radius: 8px;
-  background: #e9e8e5;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .case:hover .case-media img,
+  .case:hover .case-placeholder {
+    transform: scale(1.04);
+  }
 }
 
 .case-name,
@@ -969,6 +980,11 @@ ul {
   }
   .book-call-sparks {
     display: none;
+  }
+  .case-media img,
+  .case-placeholder {
+    transition: none;
+    transform: none !important;
   }
 }
 
