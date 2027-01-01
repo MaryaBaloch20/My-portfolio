@@ -1,9 +1,9 @@
 // Runs after the normal build. Writes a full HTML file for every page in
 // src/seo.ts (plus 404.html), with that page's content, title, description,
 // share tags and structured data already inside, and writes sitemap.xml.
-import { readFileSync, writeFileSync, readdirSync, rmSync } from 'node:fs'
+import { readFileSync, writeFileSync, readdirSync, rmSync, mkdirSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
-import { resolve } from 'node:path'
+import { resolve, dirname } from 'node:path'
 
 const server = await import(pathToFileURL(resolve('dist-server/entry-server.js')).href)
 const { render, pages, notFoundMeta, structuredData, SITE_URL } = server
@@ -57,6 +57,7 @@ function build(path, meta, url, page) {
 for (const p of pages) {
   const url = `${SITE_URL}${p.path}`
   const file = p.path === '/' ? 'dist/index.html' : `dist${p.path}.html`
+  mkdirSync(dirname(file), { recursive: true })
   writeFileSync(file, build(p.path, p, url, p.path === '/about' ? 'about' : 'work'))
   console.log(`prerendered ${p.path} -> ${file}`)
 }

@@ -4,6 +4,8 @@ import SidePanel from './components/SidePanel'
 import Work from './components/Work'
 import About from './components/About'
 import CaseStudies from './components/CaseStudies'
+import CaseStudy from './components/CaseStudy'
+import { caseStudyFor } from './content'
 import NotFound from './components/NotFound'
 import { usePath } from './router'
 import { notFoundMeta, pageFor, SITE_URL } from './seo'
@@ -16,6 +18,7 @@ export default function App() {
   const path = usePath()
   const isAbout = path === '/about'
   const page = pageFor(path)
+  const study = path.startsWith('/case-studies/') ? caseStudyFor(path.slice('/case-studies/'.length)) : undefined
 
   // Keep the tab title and link-preview tags right when moving between pages.
   useEffect(() => {
@@ -41,7 +44,17 @@ export default function App() {
       <div className="layout">
         <SidePanel isHome={path === '/'} />
         <main className="main">
-          {isAbout ? <About /> : path === '/case-studies' ? <CaseStudies /> : page ? <Work /> : <NotFound />}
+          {isAbout ? (
+            <About />
+          ) : path === '/case-studies' ? (
+            <CaseStudies />
+          ) : study ? (
+            <CaseStudy study={study} />
+          ) : page ? (
+            <Work />
+          ) : (
+            <NotFound />
+          )}
         </main>
       </div>
     </div>

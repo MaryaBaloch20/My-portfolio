@@ -50,7 +50,7 @@ export default function Header({ path }: { path: string }) {
           <a href="/" onClick={onLinkClick} className={path === '/' ? 'active' : ''}>
             Work
           </a>
-          <a href="/case-studies" onClick={onLinkClick} className={path === '/case-studies' ? 'active' : ''}>
+          <a href="/case-studies" onClick={onLinkClick} className={path.startsWith('/case-studies') ? 'active' : ''}>
             Case studies
           </a>
           <a href="/about" onClick={onLinkClick} className={path === '/about' ? 'active' : ''}>

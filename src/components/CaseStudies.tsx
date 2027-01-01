@@ -1,4 +1,5 @@
-import { caseStudies } from '../data'
+import { caseStudies } from '../content'
+import { onLinkClick } from '../router'
 
 export default function CaseStudies() {
   return (
@@ -10,11 +11,11 @@ export default function CaseStudies() {
       </div>
       <div className="grid grid-cases">
         {caseStudies.map((c, i) => (
-          <article className="case" key={c.name}>
+          <a className="case" key={c.slug} href={`/case-studies/${c.slug}`} onClick={onLinkClick}>
             <div className="case-media">
               <div className="case-frame">
-                {c.image ? (
-                  <img src={c.image} alt={`${c.name} mockup`} loading={i < 4 ? 'eager' : 'lazy'} decoding="async" />
+                {c.cover ? (
+                  <img src={c.cover} alt={`${c.name} mockup`} loading={i < 4 ? 'eager' : 'lazy'} decoding="async" />
                 ) : (
                   <div className="case-placeholder" aria-hidden="true" />
                 )}
@@ -22,7 +23,7 @@ export default function CaseStudies() {
             </div>
             <h2 className="case-name">{c.name}</h2>
             <p className="case-line">{c.line}</p>
-          </article>
+          </a>
         ))}
       </div>
     </section>

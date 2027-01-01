@@ -2,6 +2,7 @@
 // To add a page: add an entry here, add its route in App.tsx. The build then
 // writes its HTML file, its meta tags and its sitemap entry by itself.
 import { links } from './data'
+import { caseStudies } from './content'
 
 export const SITE_URL = 'https://www.maryadesigns.com'
 export const SITE_NAME = 'Marya Baloch'
@@ -38,6 +39,16 @@ export const pages: PageMeta[] = [
     updated: '2026-12-30',
   },
 ]
+
+// One page per case study, from the editor's content.
+for (const c of caseStudies) {
+  pages.push({
+    path: `/case-studies/${c.slug}`,
+    title: `${c.name} | Case Study by Marya Baloch`,
+    description: c.line || `A product design case study by Marya Baloch.`,
+    updated: '2027-01-01',
+  })
+}
 
 export const notFoundMeta = {
   title: 'Page not found | Marya Baloch',

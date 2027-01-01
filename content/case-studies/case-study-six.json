@@ -1,0 +1,18 @@
+{
+  "name": "Case study six",
+  "line": "One line on the project and what it changed",
+  "order": 60,
+  "cover": null,
+  "role": "Product designer",
+  "result": "One or two lines on the outcome of the project.",
+  "hero": null,
+  "body": [
+    {
+      "discriminant": "text",
+      "value": {
+        "heading": "Overview",
+        "paragraphs": "Placeholder text for this case study."
+      }
+    }
+  ]
+}

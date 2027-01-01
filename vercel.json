@@ -1,4 +1,21 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/admin",
+      "destination": "/keystatic",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/keystatic/:path*",
+      "destination": "/api/keystatic?path=:path*"
+    },
+    {
+      "source": "/keystatic/:path*",
+      "destination": "/keystatic.html"
+    }
+  ]
 }
